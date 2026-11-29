@@ -44,9 +44,6 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-`requirements.txt` does not include `fpdf2`, which is only needed to rebuild the report:
-`pip install fpdf2`.
-
 ## Running the notebook
 
 Open `agentic_system.ipynb` with the `.venv` kernel and run it from the project folder (paths are relative to the
