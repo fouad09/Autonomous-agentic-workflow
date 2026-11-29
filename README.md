@@ -1,7 +1,7 @@
 # Autonomous Accounts-Payable Invoice Triage
 
 #### Project 6: Design of Autonomous or Semi-Autonomous Agents, Workflows, and Safeguards
-#### Framework: [pydantic-ai](https://ai.pydantic.dev/) · 
+#### Framework: [pydantic-ai](https://ai.pydantic.dev/)
 #### Domain: financial workflow (accounts payable)
 
 A multi-agent workflow that reads raw vendor-invoice text, gathers evidence with tools, and decides
