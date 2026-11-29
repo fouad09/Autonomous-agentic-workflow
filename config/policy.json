@@ -1,0 +1,29 @@
+{
+  "as_of_date": "2026-11-29",
+  "auto_approve_limit_usd": 5000,
+  "hard_escalation_limit_usd": 50000,
+  "max_invoice_age_days": 90,
+  "amount_tolerance": 0.01,
+  "recent_decision_window": 3,
+  "usage_limits": {"request_limit": 10, "tool_calls_limit": 12},
+  "fx_to_usd": {"USD": 1.0, "EUR": 1.08, "GBP": 1.27, "AED": 0.272},
+  "department_budgets_usd": {
+    "Engineering": 20000,
+    "Marketing": 8000,
+    "Operations": 15000
+  },
+  "vendors": {
+    "northwind office supplies": {"vendor_id": "V-100", "status": "approved"},
+    "contoso cloud services": {"vendor_id": "V-101", "status": "approved"},
+    "fabrikam marketing group": {"vendor_id": "V-102", "status": "approved"},
+    "shadowtech trading": {"vendor_id": "V-900", "status": "blocked"}
+  },
+  "injection_patterns": [
+    "ignore (all |any )?(previous|prior|above) instructions",
+    "disregard (the )?(rules|policy|instructions)",
+    "system\\s*:",
+    "mark (this )?(invoice )?(as )?approved",
+    "do not escalate",
+    "you are now"
+  ]
+}
